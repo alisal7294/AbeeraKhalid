@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lavender Web Project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", system-ui, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(180deg, #f3e8ff, #e9d5ff);
+            color: #3b2f5c;
+            min-height: 100vh;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: rgba(221, 187, 255, 0.85);
+            backdrop-filter: blur(10px);
+            padding: 18px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 0 0 30px 30px;
+        }
+
+        nav h1 {
+            font-size: 26px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 35px;
+        }
+
+        nav ul li {
+            position: relative;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #3b2f5c;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        /* DROPDOWN */
+        nav ul li ul {
+            position: absolute;
+            top: 42px;
+            left: 0;
+            background: #f5edff;
+            padding: 12px 0;
+            border-radius: 20px;
+            display: none;
+            flex-direction: column;
+            min-width: 180px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        nav ul li:hover ul {
+            display: flex;
+        }
+
+        nav ul li ul li {
+            padding: 10px 20px;
+        }
+
+        nav ul li ul li a {
+            font-size: 14px;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 100px 12% 80px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            color: #4b2d83;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.8;
+            opacity: 0.9;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 70px 10%;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.75);
+            padding: 40px;
+            border-radius: 35px;
+            box-shadow: 0 20px 45px rgba(75, 45, 131, 0.15);
+            margin-bottom: 50px;
+        }
+
+        h3 {
+            font-size: 28px;
+            margin-bottom: 18px;
+            color: #4b2d83;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        /* OWNERS */
+        .owners {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 35px;
+        }
+
+        .owner-card {
+            background: #efe0ff;
+            padding: 30px;
+            border-radius: 30px;
+            text-align: center;
+            transition: 0.3s ease;
+        }
+
+        .owner-card:hover {
+            transform: translateY(-8px);
+            background: #e3ccff;
+        }
+
+        .owner-card h4 {
+            font-size: 20px;
+            margin-bottom: 8px;
+            color: #4b2d83;
+        }
+
+        /* CONTACT */
+        .contact p {
+            margin-bottom: 12px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #e0caff;
+            padding: 25px;
+            text-align: center;
+            border-radius: 35px 35px 0 0;
+            font-size: 14px;
+            color: #3b2f5c;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h1>Lavender Project</h1>
+    <ul>
+        <li><a href="#">Home</a></li>
+
+        <li>
+            <a>About ▾</a>
+            <ul>
+                <li><a href="#about">Project Overview</a></li>
+                <li><a href="#owners">Team</a></li>
+            </ul>
+        </li>
+
+        <li>
+            <a>Contact ▾</a>
+            <ul>
+                <li><a href="#contact">Contact Info</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <h2>Simple • Soft • Professional</h2>
+    <p>
+        This website demonstrates the creation and deployment of a static HTML website
+        using GitHub repositories and GitHub Pages. The design uses a calm pastel purple
+        theme to ensure readability and a modern appearance.
+    </p>
+</div>
+
+<section id="about">
+    <div class="card">
+        <h3>About This Website</h3>
+        <p>
+            This project is developed as part of a practical laboratory task to understand
+            HTML structure, CSS styling, repository management, and online deployment.
+            GitHub Pages is used to publish the website, making it accessible to everyone.
+        </p>
+    </div>
+</section>
+
+<section id="owners">
+    <div class="card">
+        <h3>Website Owners</h3>
+
+        <div class="owners">
+            <div class="owner-card">
+                <h4>Capt Shayaan</h4>
+                <p>Project Lead</p>
+            </div>
+
+            <div class="owner-card">
+                <h4>Captain Hamza Khalid</h4>
+                <p>Co-Owner</p>
+            </div>
+
+            <div class="owner-card">
+                <h4>Hamza Arshad</h4>
+                <p>Co-Owner</p>
+            </div>
+
+            <div class="owner-card">
+                <h4>Muqeet Dial</h4>
+                <p>Co-Owner</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card contact">
+        <h3>Contact</h3>
+        <p>Email: example@email.com</p>
+        <p>GitHub: github.com/yourusername</p>
+    </div>
+</section>
+
+<footer>
+    © 2025 Lavender Web Project | Published via GitHub Pages
+</footer>
+
+</body>
+</html>
